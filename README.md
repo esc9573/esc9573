@@ -7,7 +7,7 @@
 
 - 🌱 I’m currently learning **At the Technological Institute in Beni Suef**
 
-- 👨‍💻 All of my projects are available at [On this platform:https://github.com/esc9573](On this platform:https://github.com/esc9573)
+- 👨‍💻 All of my projects are available at (On this platform:https://github.com/esc9573)
 
 - 📝 I regularly write articles on [About tourism, investment, students, and the beginning of the journey](About tourism, investment, students, and the beginning of the journey)
 
