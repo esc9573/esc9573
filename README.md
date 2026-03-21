@@ -3,8 +3,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=esc9573&label=Profile%20views&color=0e75b6&style=flat" alt="esc9573" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=esc9573" alt="esc9573" /></a> </p>
-
 - 🌱 I’m currently learning **At the Technological Institute in Beni Suef**
 
 - 👨‍💻 All of my projects are available at (On this platform:https://github.com/esc9573)
