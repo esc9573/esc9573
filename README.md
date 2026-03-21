@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Ziad Waleed</h1>
 <h3 align="center">Turning complex designs into pixel-perfect reality with React & Tailwind. I don't just write code; I build seamless user experiences that actually work.</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=esc9573&label=Profile%20views&color=0e75b6&style=flat" alt="esc9573" /> </p>
+<p align="left"> <img src="[https://komarev.com/ghpvc/?username=esc9573](https://avatars.githubusercontent.com/u/192197622?s=400&u=915d29efdb48684d919c246f8cd85f1051f7e34b&v=4)&label=Profile%20views&color=0e75b6&style=flat" alt="esc9573" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=esc9573" alt="esc9573" /></a> </p>
 
